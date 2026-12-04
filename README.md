@@ -27,11 +27,12 @@ Or see every version on the [Releases page](https://github.com/MilkshakeSR/Midni
 - **Twelve opponents with personalities**: Rocky the tight boxer, Lulu who calls everything, the balanced Professor, Maverick the bluffer, Granny Rose the rock, Vega the trapper, Mei the mathematician, Captain Finn the unpredictable and more, up to **The Midnight Boss**, who studies your play and adapts. Each has an animated cartoon portrait, a bio, friendly chat and emotes, and Easy, Medium, Hard or Expert difficulty.
 - **They play fair**: opponents only ever see their own cards and the table. They think about likely hands from your actions, pot odds, position and the board, never your cards or the deck.
 - **Four ways to play**: cash games at nine stakes from 1K/2K to 250M/500M in five rooms; Sit & Go tournaments with rising blinds and prizes; the eight-opponent Heads-up Challenge; and the relaxed Training Table.
-- **Learn as you go**: a hand strength meter, outs ("9 outs to a flush, about 35% by the river"), pot odds with a "profitable / not profitable" sign, a post-hand coach, opponent stats and notes, a hand-rankings card, a three-hand guided tutorial and a full hand history with step-by-step replays.
+- **Learn as you go**: a hand strength meter, outs ("9 outs to a flush, about 35% by the river"), pot odds with a "profitable / not profitable" sign, a post-hand coach, opponent stats and notes, a hand-rankings card, tutorials (three guided hands at a practice table with "Show me", and a tour of the table) and a full hand history with step-by-step replays.
 - **Big moments**: cards fly, flops flip one by one, all-ins get a spotlight and live winning percentages as the cards come, winning hands lift and glow, and royal flushes get a celebration all of their own.
 - **Your bankroll**: start with 100K up to 1B, or Unlimited. Top up for free whenever you like. Chip stacks from 1K up to an iridescent 1B diamond chip.
 - **Extras**: 37 achievements, detailed statistics with a results chart, a daily featured table, your own name and avatar.
 - **Original everything**: cards, chips, portraits, sound effects and late-night jazz were all made for this game.
+- **Part of the Midnight family**: built on Midnight Core, so settings (display, cards, sound, accessibility, wellbeing, updates) are shared with every Midnight game, with optional time reminders, reality checks and a session limit.
 - **Comfortable**: fullscreen on any display from a 13" MacBook Air to ultrawide, keyboard and controller support, larger text, reduce motion, high-contrast cards, a 4-colour deck and colour-blind-friendly indicators.
 
 ## Requirements
@@ -54,11 +55,13 @@ Or see every version on the [Releases page](https://github.com/MilkshakeSR/Midni
 
 ## Updates
 
-Midnight Poker checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check now**). When there's an update it shows what's new and a **Download update** button, but never in the middle of a hand. Download it and install it the same way as above; your game and settings are kept.
+Midnight Poker checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check Now**). When there's an update, it shows what's new and an **Update Now** button, but never in the middle of a hand. Update Now downloads the new version, checks its signature, installs it and restarts the game; your game and settings are kept. If anything goes wrong, the previous version is put back.
+
+Updating from 1.0.x: install 1.1.0 once the usual way (1.0.x offers the download); Update Now works from then on.
 
 ## Privacy
 
-Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version number. No accounts, analytics or tracking.
+Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version (and, when you choose Update Now, downloads it). No accounts, analytics or tracking.
 
 ## Play responsibly
 
